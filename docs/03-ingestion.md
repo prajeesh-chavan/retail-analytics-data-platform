@@ -7,7 +7,7 @@
 - radp_dev: development sandbox
 
 ## Commands
-bq --location=asia-south1 mk -d retail-analytics-data-platform:radp_bronze
-bq --location=asia-south1 mk -d retail-analytics-data-platform:radp_silver
-bq --location=asia-south1 mk -d retail-analytics-data-platform:radp_gold
-bq --location=asia-south1 mk -d retail-analytics-data-platform:radp_dev
+bq --location=US mk -d retail-analytics-data-platform:radp_bronze_us
+bq --location=US mk -d retail-analytics-data-platform:radp_silver_us
+bq --location=US mk -d retail-analytics-data-platform:radp_gold_us
+bq --location=US mk -d retail-analytics-data-platform:radp_dev_us

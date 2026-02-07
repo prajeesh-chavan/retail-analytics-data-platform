@@ -30,4 +30,17 @@ models:
         tests: [not_null, unique]
       - name: retail_price
         tests: [not_null]
+  - name: stg_order_items
+    description: "Cleaned order items from theLook. Grain: 1 row per order item."
+    columns:
+      - name: order_item_id
+        tests: [not_null, unique]
+      - name: order_id
+        tests: [not_null]
+      - name: product_id
+        tests: [not_null]
+      - name: customer_id
+        tests: [not_null]
+      - name: sale_price
+        tests: [not_null]
 

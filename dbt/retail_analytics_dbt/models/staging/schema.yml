@@ -11,6 +11,9 @@ models:
       - name: customer_id
         tests:
           - not_null
+          - relationships:
+              to: ref('stg_users')
+              field: customer_id
       - name: order_status
         tests:
           - not_null
@@ -36,11 +39,21 @@ models:
       - name: order_item_id
         tests: [not_null, unique]
       - name: order_id
-        tests: [not_null]
+        tests:
+          - relationships:
+              to: ref('stg_orders')
+              field: order_id
       - name: product_id
-        tests: [not_null]
+        tests:
+          - relationships:
+              to: ref('stg_products')
+              field: product_id
       - name: customer_id
-        tests: [not_null]
+        tests:
+          - relationships:
+              to: ref('stg_users')
+              field: customer_id
       - name: sale_price
         tests: [not_null]
+  
 

@@ -4,9 +4,31 @@ sources:
   - name: thelook
     database: bigquery-public-data
     schema: thelook_ecommerce
+
     tables:
       - name: orders
+        loaded_at_field: created_at
+        freshness:
+          warn_after: {count: 24, period: hour}
+          error_after: {count: 48, period: hour}
+
       - name: order_items
-      - name: products
+        loaded_at_field: created_at
+        freshness:
+          warn_after: {count: 24, period: hour}
+          error_after: {count: 48, period: hour}
+
       - name: users
+        loaded_at_field: created_at
+        freshness:
+          warn_after: {count: 24, period: hour}
+          error_after: {count: 48, period: hour}
+
       - name: events
+        loaded_at_field: created_at
+        freshness:
+          warn_after: {count: 24, period: hour}
+          error_after: {count: 48, period: hour}
+
+      - name: products
+        # No timestamp column in this source table, so freshness is not applicable

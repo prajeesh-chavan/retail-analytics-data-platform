@@ -23,3 +23,11 @@ models:
         tests: [not_null]
       - name: created_at
         tests: [not_null]
+  - name: stg_products
+    description: "Cleaned products from theLook. Grain: 1 row per product."
+    columns:
+      - name: product_id
+        tests: [not_null, unique]
+      - name: retail_price
+        tests: [not_null]
+
